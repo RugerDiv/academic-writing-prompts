@@ -12,10 +12,31 @@ Detailed prompts for academic sentence revision, a Chapter 2 review of related l
 
 ## Use the full prompt
 
-1. Open the prompt file for the section being written.
-2. Copy the complete prompt, including the detailed rules and final study brief.
-3. Supply the actual research questions, variables, population, sources, citation style, and institutional requirements.
-4. Review each claim, citation, method, and legal reference against the original source and the institution's rules.
+### Clone or download
+
+Install Git, open a terminal, and run:
+
+```powershell
+git clone https://github.com/RugerDiv/academic-writing-prompts.git
+cd academic-writing-prompts
+```
+
+To update your local copy later, run this from inside the `academic-writing-prompts` folder:
+
+```powershell
+git pull origin main
+```
+
+Without Git, open this repository on GitHub and choose **Code > Download ZIP**.
+
+### Use a prompt
+
+These are Markdown templates, not an application or citation database; there is nothing to install or run.
+
+1. Open `prompts/academic/` and choose the full revision, Chapter 2, or Chapter 3 prompt from the catalog.
+2. Open the `.md` file and copy all of it. Do not copy only the short description in this README.
+3. Paste the complete prompt into a new AI chat and fill in its study brief. For Chapter 2, provide the actual studies or verified source matrix. For Chapter 3, include Chapter 1, the SOP, confirmed sample details, and the required method.
+4. Review every claim, citation, method, law, and formatting choice against the original source and the institution's instructions before using the draft.
 
 The Chapter 2 and Chapter 3 prompts use placeholders for details that must come from the researcher's study. They do not invent sample sizes, citations, findings, permissions, approvals, or statistical results. Missing information should remain explicit rather than being filled with guesses.
 
