@@ -54,7 +54,7 @@ The Chapter 2 and Chapter 3 prompts use placeholders for details that must come 
 
 ## Related collections
 
-See the [Prompt Collections index](https://github.com/RugerDiv/prompt-collections) for software, productivity, product-marketing, and chess prompts.
+See the [Prompt Collections index](https://github.com/RugerDiv/prompt-collections) for software, productivity, and product-marketing prompts.
 
 ## License
 
