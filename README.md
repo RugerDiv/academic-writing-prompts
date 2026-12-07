@@ -2,6 +2,8 @@
 
 Detailed prompts for academic sentence revision, a Chapter 2 review of related literature and studies, and a Chapter 3 research methodology. These are long-form workflows with source-integrity checks, section requirements, output formats, and context fields—not shortened prompt summaries.
 
+![How to use a prompt: get the collection, open a full Markdown prompt, add the requested context, and verify the response](docs/images/how-to-use.svg)
+
 ## Prompt catalog
 
 | Prompt | Use it for |
@@ -28,6 +30,8 @@ git pull origin main
 ```
 
 Without Git, open this repository on GitHub and choose **Code > Download ZIP**.
+
+On Windows, run these Git commands in PowerShell or the VS Code integrated terminal; in VS Code, choose **File > Open Folder** and open `academic-writing-prompts`. On Android with Termux, install Git with `pkg update` and `pkg install git`, then run the same clone and update commands from the Termux shell. This collection contains Markdown files only; it has no app to install or run.
 
 ### Use a prompt
 
